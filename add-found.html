@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Found Pet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🐾 Lost & Found Pets</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="add-lost.html">Add Lost Pet</a>
+            <a href="add-found.html">Add Found Pet</a>
+        </nav>
+    </header>
+
+    <section class="form-section">
+        <h2>Report Found Pet</h2>
+        <form id="foundPetForm">
+            <label>Pet Type*</label>
+            <select id="foundPetType" required>
+                <option value="">Select Type</option>
+                <option value="Dog">Dog</option>
+                <option value="Cat">Cat</option>
+            </select>
+
+            <label>Breed*</label>
+            <select id="foundBreed" required>
+                <option value="">Select Breed</option>
+            </select>
+
+            <label>Color*</label>
+            <select id="foundColor" required>
+                <option value="">Select Color</option>
+                <option value="Black">Black</option>
+                <option value="White">White</option>
+                <option value="Brown">Brown</option>
+                <option value="Golden">Golden</option>
+                <option value="Gray">Gray</option>
+                <option value="Other">Other</option>
+            </select>
+            <input type="text" id="foundCustomColor" placeholder="Enter custom color" style="display:none;">
+
+            <label>Found Location*</label>
+            <input type="text" id="foundLocation" required>
+
+            <label>Date Found*</label>
+            <input type="date" id="dateFound" required>
+
+            <label>Description*</label>
+            <textarea id="foundDescription" required></textarea>
+
+            <label>Upload Image*</label>
+            <input type="file" id="foundImage" accept="image/*" required>
+
+            <button type="submit" class="btn">Submit</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
